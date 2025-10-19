@@ -1,0 +1,1100 @@
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1095.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1095.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3059.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3059.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4421.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4421.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1709.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1709.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f923.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f923.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c176.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c176.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f835.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f835.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c407.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c407.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1920.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1920.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c806.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c806.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3221.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3221.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1233.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1233.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5350.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5350.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1829.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1829.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2665.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2665.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2009.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2009.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f862.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f862.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1155.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1155.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c427.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c427.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s971.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s971.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f902.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f902.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1396.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1396.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1512.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1512.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2617.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2617.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1911.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1911.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s942.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s942.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3674.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3674.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2342.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2342.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4312.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4312.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s759.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s759.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5695.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5695.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s23.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s23.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s975.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s975.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1341.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1341.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f386.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f386.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f740.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f740.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3468.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3468.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2637.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2637.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1567.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1567.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c823.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c823.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2430.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2430.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f465.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f465.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5124.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5124.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f667.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f667.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2004.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2004.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c126.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c126.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f805.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f805.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s551.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s551.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5070.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5070.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4040.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4040.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2549.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2549.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4634.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4634.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5653.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5653.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1677.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1677.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3067.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3067.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s757.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s757.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5423.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5423.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f661.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f661.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2927.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2927.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2956.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2956.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c189.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c189.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1394.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1394.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1594.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1594.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1271.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1271.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1028.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1028.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c107.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c107.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2746.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2746.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1135.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1135.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1286.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1286.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1293.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1293.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2476.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2476.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c452.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c452.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1224.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1224.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1095.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1095.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4332.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4332.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1691.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1691.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1427.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1427.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f141.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f141.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f782.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f782.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2654.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2654.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3401.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3401.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c581.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c581.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1534.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1534.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2148.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2148.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2029.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2029.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s2027.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s2027.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s129.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s129.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5722.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5722.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1736.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1736.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1892.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1892.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s2011.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s2011.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1006.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1006.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4256.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4256.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2220.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2220.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3863.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3863.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3138.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3138.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2059.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2059.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2652.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2652.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2612.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2612.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2130.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2130.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c247.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c247.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1604.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1604.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f575.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f575.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3002.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3002.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c648.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c648.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s673.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s673.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5061.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5061.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4490.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4490.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2999.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2999.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c377.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c377.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5767.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5767.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s896.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s896.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2523.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2523.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f246.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f246.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s628.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s628.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1794.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1794.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2859.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2859.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2454.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2454.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f366.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f366.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5620.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5620.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4357.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4357.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f235.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f235.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5200.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5200.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3672.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3672.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2815.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2815.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5725.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5725.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f195.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f195.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2272.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2272.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c282.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c282.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2026.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2026.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1285.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1285.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1409.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1409.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1655.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1655.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3533.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3533.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4620.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4620.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1201.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1201.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s701.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s701.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f783.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f783.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4139.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4139.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4377.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4377.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2307.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2307.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s615.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s615.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1357.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1357.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1964.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1964.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1899.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1899.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5593.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5593.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2306.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2306.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f27.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f27.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c815.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c815.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1522.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1522.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5355.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5355.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5426.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5426.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2951.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2951.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1195.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1195.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2445.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2445.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5221.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5221.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1051.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1051.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2417.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2417.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1465.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1465.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1498.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1498.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f456.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f456.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f676.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f676.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2086.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2086.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c234.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c234.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1821.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1821.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f3022.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f3022.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2916.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2916.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3168.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3168.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1685.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1685.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s259.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s259.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1311.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1311.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1339.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1339.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1274.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1274.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f453.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f453.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1461.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1461.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3970.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3970.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f546.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f546.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3667.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3667.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3630.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3630.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1070.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1070.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1459.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1459.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2142.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2142.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2265.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2265.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1547.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1547.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1272.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1272.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1558.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1558.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f177.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f177.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2428.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2428.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2518.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2518.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f103.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f103.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4487.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4487.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f3078.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f3078.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1080.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1080.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s629.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s629.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1098.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1098.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c544.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c544.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1169.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1169.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1847.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1847.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1826.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1826.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s2017.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s2017.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4230.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4230.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3010.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3010.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1366.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1366.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4376.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4376.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2404.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2404.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2357.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2357.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1084.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1084.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f236.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f236.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f317.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f317.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2359.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2359.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1613.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1613.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4735.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4735.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3704.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3704.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s863.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s863.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s157.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s157.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2217.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2217.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2133.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2133.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1615.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1615.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2514.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2514.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2816.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2816.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1607.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1607.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f233.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f233.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4075.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4075.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1556.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1556.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s344.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s344.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2898.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2898.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c8.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c8.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1720.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1720.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1191.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1191.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s788.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s788.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1722.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1722.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2321.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2321.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3488.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3488.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1593.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1593.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2093.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2093.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3179.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3179.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3410.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3410.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1585.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1585.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f3111.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f3111.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f109.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f109.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s873.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s873.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f74.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f74.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4041.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4041.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4830.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4830.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2181.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2181.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f388.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f388.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4960.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4960.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2524.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2524.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2384.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2384.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1578.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1578.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4592.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4592.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2906.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2906.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4725.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4725.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1410.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1410.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3854.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3854.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2321.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2321.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4191.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4191.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1076.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1076.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1999.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1999.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c843.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c843.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3861.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3861.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1359.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1359.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4606.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4606.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f297.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f297.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s2031.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s2031.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s684.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s684.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5326.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5326.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s937.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s937.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s633.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s633.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f780.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f780.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1300.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1300.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1711.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1711.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3286.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3286.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s2010.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s2010.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s171.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s171.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3986.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3986.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5151.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5151.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4275.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4275.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1686.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1686.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1356.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1356.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1357.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1357.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1077.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1077.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s336.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s336.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3013.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3013.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5444.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5444.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2502.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2502.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3530.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3530.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3305.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3305.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s655.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s655.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1301.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1301.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5598.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5598.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1322.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1322.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3446.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3446.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1908.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1908.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c619.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c619.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s767.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s767.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1598.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1598.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1424.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1424.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1202.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1202.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5242.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5242.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2726.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2726.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3521.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3521.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4067.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4067.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5746.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5746.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4552.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4552.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5549.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5549.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5375.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5375.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c187.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c187.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4641.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4641.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s836.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s836.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c926.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c926.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2063.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2063.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s374.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s374.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c980.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c980.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1754.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1754.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2590.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2590.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5411.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5411.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4391.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4391.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1456.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1456.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c444.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c444.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1174.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1174.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2606.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2606.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3897.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3897.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4516.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4516.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2897.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2897.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3804.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3804.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2852.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2852.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1779.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1779.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c602.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c602.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c57.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c57.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f471.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f471.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s373.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s373.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3223.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3223.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4876.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4876.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4000.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4000.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3320.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3320.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3471.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3471.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1139.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1139.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c146.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c146.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2391.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2391.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f3019.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f3019.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1030.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1030.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2108.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2108.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5636.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5636.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4594.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4594.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1193.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1193.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s669.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s669.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5552.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5552.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1404.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1404.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2109.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2109.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f742.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f742.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2076.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2076.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s94.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s94.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2125.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2125.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1281.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1281.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2501.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2501.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1623.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1623.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4613.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4613.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4570.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4570.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3618.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3618.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1714.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1714.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s2030.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s2030.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1919.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1919.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1975.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1975.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c436.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c436.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c44.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c44.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c12.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c12.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s861.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s861.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5378.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5378.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s303.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s303.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f131.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f131.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1082.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1082.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2979.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2979.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s382.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s382.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1392.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1392.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f867.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f867.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5211.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5211.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4601.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4601.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f237.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f237.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2513.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2513.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3074.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3074.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5240.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5240.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2697.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2697.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1558.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1558.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1433.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1433.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4985.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4985.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5524.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5524.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2647.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2647.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s378.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s378.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f876.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f876.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2007.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2007.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1671.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1671.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c709.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c709.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3724.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3724.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f489.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f489.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1358.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1358.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1061.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1061.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2556.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2556.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1642.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1642.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2736.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2736.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3994.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3994.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1921.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1921.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f476.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f476.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2151.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2151.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4453.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4453.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4450.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4450.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1546.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1546.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1489.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1489.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3086.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3086.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1208.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1208.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1187.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1187.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2613.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2613.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3638.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3638.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1256.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1256.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2997.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2997.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2465.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2465.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3055.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3055.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s520.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s520.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1856.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1856.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4301.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4301.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1753.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1753.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s875.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s875.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f229.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f229.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f477.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f477.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f937.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f937.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1873.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1873.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1268.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1268.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f823.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f823.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1929.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1929.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1154.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1154.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1531.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1531.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5222.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5222.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1408.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1408.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s725.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s725.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f866.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f866.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c412.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c412.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5631.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5631.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2289.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2289.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1839.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1839.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2343.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2343.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3005.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3005.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s827.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s827.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3101.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3101.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f3165.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f3165.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f952.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f952.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2252.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2252.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2558.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2558.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2090.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2090.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4662.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4662.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2227.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2227.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2414.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2414.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2782.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2782.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f293.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f293.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f955.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f955.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1718.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1718.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4379.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4379.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4803.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4803.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1263.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1263.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1809.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1809.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4001.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4001.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s716.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s716.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1518.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1518.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4120.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4120.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3516.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3516.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c647.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c647.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2349.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2349.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1621.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1621.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3543.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3543.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5043.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5043.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f3101.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f3101.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4180.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4180.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1160.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1160.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1251.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1251.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2434.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2434.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5036.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5036.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2864.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2864.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s204.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s204.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1295.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1295.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4418.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4418.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f486.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f486.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2097.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2097.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1040.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1040.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c734.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c734.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1033.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1033.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2436.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2436.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4649.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4649.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s961.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s961.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4129.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4129.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1042.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1042.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1855.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1855.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2433.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2433.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f390.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f390.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f204.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f204.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c467.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c467.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f139.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f139.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1504.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1504.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2073.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2073.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f3108.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f3108.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2376.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2376.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s62.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s62.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3285.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3285.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2192.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2192.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f487.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f487.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f369.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f369.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1266.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1266.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2408.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2408.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1479.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1479.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2862.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2862.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2867.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2867.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2923.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2923.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1684.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1684.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4060.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4060.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5291.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5291.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s753.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s753.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4245.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4245.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2041.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2041.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2588.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2588.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s868.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s868.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f3027.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f3027.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f601.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f601.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f3032.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f3032.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4194.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4194.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f943.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f943.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c679.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c679.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f307.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f307.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1665.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1665.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1339.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1339.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c49.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c49.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2888.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2888.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2031.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2031.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1260.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1260.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s296.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s296.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2634.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2634.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2270.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2270.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s658.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s658.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2700.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2700.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s880.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s880.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2209.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2209.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c175.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c175.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1296.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1296.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c565.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c565.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4780.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4780.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c606.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c606.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1010.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1010.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2552.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2552.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1766.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1766.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s966.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s966.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1437.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1437.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4776.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4776.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1995.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1995.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s449.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s449.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4759.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4759.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s545.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s545.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1568.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1568.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2019.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2019.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1007.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1007.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3459.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3459.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f160.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f160.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3722.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3722.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2849.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2849.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f3042.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f3042.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c640.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c640.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s938.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s938.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1376.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1376.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2027.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2027.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1237.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1237.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s998.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s998.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s265.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s265.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4227.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4227.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3859.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3859.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5606.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5606.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2008.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2008.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2597.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2597.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1458.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1458.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1177.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1177.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f80.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f80.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f987.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f987.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1764.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1764.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2205.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2205.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3334.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3334.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4282.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4282.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1058.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1058.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5094.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5094.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2152.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2152.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s821.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s821.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2334.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2334.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1853.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1853.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2127.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2127.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5433.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5433.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4691.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4691.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c916.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c916.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1462.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1462.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3132.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3132.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s693.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s693.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2809.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2809.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2380.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2380.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f247.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f247.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f187.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f187.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1088.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1088.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s324.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s324.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2152.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2152.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f208.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f208.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1902.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1902.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1674.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1674.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2649.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2649.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2659.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2659.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f65.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f65.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2230.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2230.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1307.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1307.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1037.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1037.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s410.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s410.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2855.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2855.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f838.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f838.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1564.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1564.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5107.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5107.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4557.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4557.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1140.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1140.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2784.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2784.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1856.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1856.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c333.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c333.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s2036.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s2036.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1264.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1264.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1782.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1782.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c745.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c745.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5584.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5584.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3171.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3171.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s927.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s927.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f3114.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f3114.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1329.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1329.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1312.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1312.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1380.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1380.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f807.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f807.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1790.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1790.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3097.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3097.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1923.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1923.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3853.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3853.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1545.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1545.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1909.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1909.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c274.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c274.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1280.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1280.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2577.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2577.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4034.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4034.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1791.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1791.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f112.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f112.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2520.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2520.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4926.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4926.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1666.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1666.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s752.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s752.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s263.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s263.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1670.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1670.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f942.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f942.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1781.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1781.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3749.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3749.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1970.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1970.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s270.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s270.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5004.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5004.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2965.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2965.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4832.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4832.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2825.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2825.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1183.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1183.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c555.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c555.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f7.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f7.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2155.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2155.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4854.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4854.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f54.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f54.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c23.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c23.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1378.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1378.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1833.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1833.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1618.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1618.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3211.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3211.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s86.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s86.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2713.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2713.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c568.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c568.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s965.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s965.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5488.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5488.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1620.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1620.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f82.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f82.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c273.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c273.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5614.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5614.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1223.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1223.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1054.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1054.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1453.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1453.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1936.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1936.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1919.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1919.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1488.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1488.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3346.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3346.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3803.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3803.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5735.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5735.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s160.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s160.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5007.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5007.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1522.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1522.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5180.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5180.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s262.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s262.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3427.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3427.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f200.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f200.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1000.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1000.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s27.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s27.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5682.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5682.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1048.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1048.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1477.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1477.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c209.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c209.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2925.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2925.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1394.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1394.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s967.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s967.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c450.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c450.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f879.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f879.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2060.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2060.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1049.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1049.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c514.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c514.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c536.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c536.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f400.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f400.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1078.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1078.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1593.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1593.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4517.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4517.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s691.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s691.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2570.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2570.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2861.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2861.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s2024.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s2024.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1159.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1159.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1755.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1755.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f3012.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f3012.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s627.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s627.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f736.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f736.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1776.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1776.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2190.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2190.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5449.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5449.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2621.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2621.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3542.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3542.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c816.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c816.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1513.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1513.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2373.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2373.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2983.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2983.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2419.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2419.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2650.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2650.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5383.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5383.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4277.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4277.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1638.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1638.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f617.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f617.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c144.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c144.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1365.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1365.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2936.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2936.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f693.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f693.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2185.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2185.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3814.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3814.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4351.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4351.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s935.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s935.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4211.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4211.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1609.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1609.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2042.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2042.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s770.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s770.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s921.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s921.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4081.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4081.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3850.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3850.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s226.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s226.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1955.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1955.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f3084.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f3084.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2644.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2644.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1329.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1329.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5562.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5562.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f545.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f545.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c102.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c102.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2980.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2980.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2682.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2682.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f635.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f635.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1193.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1193.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3242.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3242.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3954.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3954.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s835.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s835.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2939.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2939.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4624.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4624.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5340.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5340.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5478.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5478.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2345.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2345.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2347.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2347.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f76.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f76.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1116.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1116.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f3104.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f3104.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2484.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2484.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f936.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f936.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4505.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4505.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1085.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1085.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1696.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1696.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3296.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3296.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1279.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1279.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3237.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3237.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f741.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f741.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3992.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3992.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1629.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1629.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s614.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s614.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1420.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1420.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s554.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s554.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4975.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4975.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5442.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5442.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1113.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1113.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1105.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1105.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c921.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c921.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1188.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1188.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2213.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2213.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c887.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c887.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3532.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3532.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f609.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f609.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2379.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2379.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s534.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s534.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3056.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3056.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c260.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c260.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1213.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1213.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5334.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5334.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2006.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2006.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2729.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2729.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f539.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f539.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f882.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f882.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c482.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c482.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1505.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1505.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1416.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1416.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2247.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2247.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5589.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5589.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2071.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2071.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1863.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1863.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c817.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c817.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1437.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1437.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2159.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2159.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4846.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4846.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1132.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1132.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2807.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2807.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c162.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c162.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5392.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5392.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3098.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3098.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2896.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2896.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2910.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2910.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3483.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3483.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2243.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2243.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4027.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4027.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4430.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4430.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1299.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1299.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5266.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5266.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c71.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c71.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1373.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1373.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1464.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1464.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1608.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1608.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2128.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2128.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2154.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2154.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1403.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1403.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f739.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f739.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s167.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s167.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5227.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5227.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3442.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3442.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c591.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c591.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1262.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1262.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1405.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1405.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2294.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2294.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s117.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s117.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1246.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1246.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2419.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2419.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3491.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3491.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4107.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4107.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2266.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2266.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s363.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s363.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4482.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4482.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1351.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1351.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1522.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1522.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1766.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1766.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1944.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1944.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3040.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3040.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2084.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2084.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5702.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5702.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3492.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3492.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s698.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s698.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5707.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5707.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2763.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2763.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c818.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c818.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2301.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2301.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1119.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1119.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4998.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4998.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5651.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5651.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5516.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5516.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f3041.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f3041.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1893.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1893.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2032.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2032.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2622.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2622.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2307.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2307.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1667.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1667.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c754.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c754.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1336.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1336.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5003.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5003.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1449.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1449.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c697.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c697.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3529.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3529.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5504.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5504.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5484.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5484.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1838.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1838.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1820.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1820.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s2029.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s2029.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s298.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s298.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5386.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5386.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1790.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1790.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c867.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c867.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1231.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1231.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2892.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2892.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1043.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1043.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1458.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1458.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s424.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s424.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4320.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4320.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s900.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s900.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2202.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2202.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4415.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4415.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2030.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2030.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s755.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s755.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1749.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1749.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5447.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5447.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1560.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1560.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5364.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5364.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4446.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4446.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3177.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3177.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2271.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2271.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1960.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1960.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2298.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2298.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1118.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1118.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5022.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5022.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1092.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1092.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f3122.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f3122.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3017.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3017.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5005.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5005.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f336.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f336.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c656.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c656.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2016.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2016.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5566.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5566.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1470.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1470.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2761.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2761.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1382.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1382.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c881.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c881.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1137.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1137.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1771.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1771.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s999.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s999.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s794.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s794.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s704.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s704.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3734.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3734.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4737.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4737.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s418.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s418.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s442.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s442.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1205.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1205.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2876.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2876.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f93.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f93.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1016.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1016.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f488.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f488.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2993.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2993.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2650.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2650.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4693.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4693.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5399.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5399.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c319.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c319.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f908.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f908.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4978.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4978.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c950.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c950.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1808.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1808.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2489.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2489.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1804.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1804.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2805.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2805.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f49.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f49.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1688.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1688.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1806.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1806.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1381.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1381.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2861.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2861.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1413.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1413.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1962.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1962.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2755.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2755.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3316.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3316.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1968.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1968.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2531.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2531.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2692.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2692.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1623.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1623.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2950.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2950.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f880.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f880.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2705.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2705.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1795.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1795.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1507.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1507.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1040.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1040.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5526.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5526.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s269.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s269.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1590.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1590.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f591.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f591.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c297.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c297.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c828.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c828.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5011.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5011.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3077.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3077.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1926.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1926.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1150.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1150.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2280.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2280.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1232.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1232.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1078.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1078.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c78.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c78.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4636.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4636.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4683.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4683.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3303.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3303.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5092.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5092.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2234.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2234.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1244.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1244.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4099.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4099.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s954.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s954.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5489.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5489.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s968.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s968.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s508.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s508.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5044.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5044.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1502.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1502.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5065.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5065.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1288.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1288.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2739.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2739.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1382.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1382.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2234.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2234.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1383.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1383.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4155.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4155.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2401.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2401.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3742.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3742.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2363.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2363.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1864.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1864.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3852.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3852.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3362.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3362.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4066.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4066.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2585.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2585.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1070.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1070.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f760.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f760.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f3091.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f3091.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1987.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1987.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2022.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2022.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4190.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4190.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2123.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2123.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f130.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f130.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2694.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2694.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5319.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5319.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f3164.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f3164.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c13.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c13.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f821.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f821.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f3138.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f3138.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1395.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1395.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3142.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3142.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5637.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5637.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2775.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2775.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5468.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5468.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1413.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1413.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4576.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4576.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c829.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c829.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3979.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3979.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s908.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s908.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2270.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2270.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1026.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1026.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4822.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4822.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3726.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3726.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5097.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5097.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s592.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s592.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2857.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2857.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2698.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2698.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1213.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1213.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s924.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s924.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5720.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5720.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3382.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3382.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1600.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1600.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1334.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1334.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4992.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4992.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s143.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s143.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1245.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1245.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s626.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s626.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2683.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2683.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1872.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1872.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1243.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1243.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1107.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1107.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3835.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3835.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1319.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1319.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1190.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1190.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2096.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2096.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4924.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4924.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3231.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3231.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1532.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1532.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c2655.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c2655.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4005.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4005.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1230.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1230.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3207.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3207.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f1282.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f1282.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1652.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1652.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2500.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2500.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3076.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3076.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c684.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c684.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f3163.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f3163.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4090.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4090.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5118.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5118.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4821.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4821.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2264.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2264.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1541.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1541.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1531.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1531.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s735.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s735.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f846.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f846.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f473.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f473.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3972.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3972.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c5453.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c5453.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c4324.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c4324.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f949.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f949.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s1588.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s1588.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1678.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1678.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c1079.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c1079.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c705.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c705.png
+D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Image\s43.jpg,D:\Bridge_Data\Bridge_Crack_Library\Steel crack images\Label\s43.png
+D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Image\c3941.jpg,D:\Bridge_Data\Bridge_Crack_Library\Non-steel crack images\Label\c3941.png
+D:\Bridge_Data\Bridge_Crack_Library\Noise images\Image\f2521.jpg,D:\Bridge_Data\Bridge_Crack_Library\Noise images\Label\f2521.png
